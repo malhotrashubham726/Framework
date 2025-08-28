@@ -1,0 +1,51 @@
+12:38:59.012 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:38:59.015 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:38:59.015 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:38:59.022 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+12:38:59.040 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC003_LoginDDT ***
+12:39:00.639 [main] INFO  testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+12:39:00.645 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC003_LoginDDT ***
+12:39:03.563 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC003_LoginDDT ***
+12:39:05.950 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC003_LoginDDT ***
+12:39:17.043 [main] INFO  testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+12:39:17.049 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC003_LoginDDT ***
+12:39:18.681 [main] INFO  testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+14:23:32.586 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:23:32.675 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:23:33.070 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:23:33.072 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:23:34.321 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+14:23:34.374 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+14:23:36.286 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+14:23:38.061 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+14:24:06.980 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:24:07.067 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:24:07.487 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:24:07.488 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:24:08.804 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+14:24:08.843 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+14:24:10.810 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+14:24:12.140 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+14:25:14.695 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:25:14.804 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:25:15.142 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:25:15.144 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:25:15.625 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+14:25:16.311 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+14:25:18.343 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+14:25:19.755 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+14:26:01.931 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:26:02.018 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:26:02.360 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:26:02.367 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:26:02.830 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+14:26:03.547 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+14:26:05.351 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+14:26:06.666 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+14:28:30.104 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+14:28:31.315 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+14:39:19.752 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:39:19.864 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:39:20.293 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:39:20.299 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:39:21.473 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message

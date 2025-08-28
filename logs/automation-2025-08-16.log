@@ -1,0 +1,49 @@
+13:59:37.131 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+13:59:37.222 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+13:59:37.614 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+13:59:37.617 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+13:59:38.814 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+13:59:38.861 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+14:00:11.396 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:00:11.499 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:00:11.958 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:00:11.963 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:00:13.137 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+14:00:13.176 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+14:00:13.176 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug Logs...
+14:35:01.772 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:35:01.893 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:35:02.306 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:35:02.308 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:35:02.837 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+14:35:04.765 [TestNG-test-Test-1] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+14:35:04.765 [TestNG-test-Test-1] DEBUG testCases.TC001_AccountRegistrationTest - Debug Logs...
+14:35:27.452 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:35:27.549 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:35:27.976 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:35:27.979 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:35:29.086 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+14:35:29.118 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+14:36:10.900 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:36:11.117 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:36:11.504 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:36:11.506 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:36:12.650 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+14:36:12.688 [TestNG-test-Test-1] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+14:39:10.752 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:39:10.841 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:39:11.232 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:39:11.234 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:39:12.554 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+14:39:12.598 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+14:39:17.304 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:39:17.458 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:39:17.861 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:39:17.862 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:39:18.982 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
+14:39:19.013 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+14:39:51.184 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:39:51.399 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account
+14:39:51.863 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register
+14:39:51.865 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details
+14:39:53.429 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message
